@@ -8,3 +8,5 @@ aaa
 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
 
 all secrets are revoked and/or belong to test accounts
+
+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
